@@ -1,0 +1,5 @@
+Welcome to the Proyecto1 wiki!
+
+Link to [pacman song](https://www.youtube.com/watch?v=BxYzjjs6d1s)
+
+![Huevitooo](https://github.com/andreamoyac/Proyecto1/assets/151613943/7496c108-21a5-44b6-8f43-a2d6875dcc14)
