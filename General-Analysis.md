@@ -2,3 +2,4 @@
 
 # Genre
 
+Pac-Man, is one of the most iconic and popular video games of the maze genre, this genre of video games is characterised by getting players to move around in a maze-like environment in order to score points or complete objectives while avoiding obstacles or enemies.
