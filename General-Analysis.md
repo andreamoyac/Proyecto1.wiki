@@ -34,3 +34,11 @@ The Witness (2016): An open-world puzzle game featuring an island full of mazes 
 ***
 
 # Market Positioning 
+
+## Achivements
+
+## Sales 
+
+It is estimated that over 400,000 Pac-Man arcade machines were produced, generating huge coin-operated revenue. It should also be noted that as Pac-Man's popularity grew, the game was implemented on new consoles and handhelds such as the Atari 2600, Nintendo Entertainment System (NES), Game Boy, ... generating a significant amount of revenue. It is difficult to know the exact number of sales of Pacman as it has been re-released and remastered numerous times for more modern devices, without taking into account the sales of merchandising and licensing.
+
+## Awards
