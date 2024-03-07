@@ -7,7 +7,10 @@ Pac-Man, is one of the most iconic and popular video games of the maze genre, th
 <img src= "https://images.pond5.com/pacman-map-background-arcade-retro-footage-111330742_iconl.jpeg" width="500" height="300" />
 
 As it is obvious pacman has not been the only video game of this maze genre, this genre encompasses a wide variety of video games as this type of video games started to be called this way by the 80's to describe any game that focuses on exploring and solving puzzles in maze environments. It is true that pacman is not exclusively a maze game but it was one of the games that popularised the genre by introducing mazes full of ghosts and dots that the player had to collect and helping the creation of more maze games. 
+ 
+***
 
+# Similar Games
 To show that there is quite a variety of video games in this genre I would like to highlight some other famous video games of the genre such as: 
 
 Labyrinth (1972): One of the first maze games, created by Ed Thorp for the Magnavox Odyssey console. Players had to navigate through a maze using a joystick.
@@ -27,3 +30,7 @@ Portal (2007): Although best known for its innovative portal system, Portal also
 The Witness (2016): An open-world puzzle game featuring an island full of mazes and puzzles that players must solve to unravel the mystery of their surroundings.
 
 <img src= "https://cdn.akamai.steamstatic.com/steam/apps/210970/capsule_616x353.jpg?t=1598383120" width="600" height="400" />
+
+***
+
+# Market Positioning 
