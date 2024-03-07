@@ -42,3 +42,11 @@ The Witness (2016): An open-world puzzle game featuring an island full of mazes 
 It is estimated that over 400,000 Pac-Man arcade machines were produced, generating huge coin-operated revenue. It should also be noted that as Pac-Man's popularity grew, the game was implemented on new consoles and handhelds such as the Atari 2600, Nintendo Entertainment System (NES), Game Boy, ... generating a significant amount of revenue. It is difficult to know the exact number of sales of Pacman as it has been re-released and remastered numerous times for more modern devices, without taking into account the sales of merchandising and licensing.
 
 ## Awards
+
+
+
+Video Game Hall of Fame Induction: In 1999, Pac-Man was inducted into the Video Game Hall of Fame, a prestigious recognition that celebrates the lasting achievements and cultural impact of the most influential video games in history.
+
+Golden Joystick Awards: Pac-Man has won several awards at the Golden Joystick Awards, one of the oldest and most prestigious awards in the video game industry. While specific details may vary, Pac-Man has been recognised in several categories over the years.
+
+Other awards and recognitions: In addition to these specific awards, Pac-Man has been honoured with numerous other awards and recognitions over the years. These can include video game industry awards, recognition for cultural impact, and mentions in lists of the greatest games of all time.
