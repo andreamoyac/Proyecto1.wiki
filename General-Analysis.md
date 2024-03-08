@@ -50,3 +50,5 @@ It is estimated that over 400,000 Pac-Man arcade machines were produced, generat
 * Golden Joystick Awards: Pac-Man has won several awards at the Golden Joystick Awards, one of the oldest and most prestigious awards in the video game industry. While specific details may vary, Pac-Man has been recognised in several categories over the years.
 
 * Other awards and recognitions: In addition to these specific awards, Pac-Man has been honoured with numerous other awards and recognitions over the years. These can include video game industry awards, recognition for cultural impact, and mentions in lists of the greatest games of all time.
+
+## Technical profile:
