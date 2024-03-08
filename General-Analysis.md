@@ -53,61 +53,96 @@ It is estimated that over 400,000 Pac-Man arcade machines were produced, generat
 
 # Technical profile:
 
-<img src= "https://p.turbosquid.com/ts-thumb/Qu/G0KZzB/3jsCero1/00000/png/1574187819/600x600/fit_q87/e87df8811fe2537b05cedbeaa162d2208cc31c83/00000.jpg" width="600" height="400" />
+<img src= "https://p.turbosquid.com/ts-thumb/Qu/G0KZzB/3jsCero1/00000/png/1574187819/600x600/fit_q87/e87df8811fe2537b05cedbeaa162d2208cc31c83/00000.jpg" width="550" height="400" />
+
 Pacman's hardware architecture is comprised of the following components:
 
-CPU: Z80 running at 3.072 MHz
+* CPU: Z80 running at 3.072 MHz
 
-Video Processor:
-Resolution: 224x288 pixels
-Color Depth: 8-bit color
-Hardware Sprites: Supported
+* Video Processor:
 
-Memory:
-Game ROM: 16KB
-Video RAM: 1KB (for characters)
-Color RAM: 1KB (for color information)
-General RAM: 2KB
+  * Resolution: 224x288 pixels
 
-Sound:
-Sound Chip: Namco custom chip
-Voices: 3 simultaneous voices using wavetable synthesis
-Ports and I/O:
+  * Color Depth: 8-bit color
 
-Interrupt Enable: 5000h
-Sound Enable: 5001h
-Auxiliary Board Enable: 5002h (unused in Pacman)
-Flip Screen: 5003h
-Player Start Lights: 5004h (Player 1), 5005h (Player 2)
-Coin Lockout: 5006h
-Coin Counter: 5007h
+  * Hardware Sprites: Supported
 
-Inputs:
-Joystick and Coin Slots: IN0 port (read-only at address 5000h)
-Player 2 Joystick and Start Buttons (cocktail mode only): IN1 port (read-only at address 5040h)
+* Memory:
+
+  * Game ROM: 16KB
+
+  * Video RAM: 1KB (for characters)
+
+  * Color RAM: 1KB (for color information)
+
+  * General RAM: 2KB
+
+* Sound:
+
+  * Sound Chip: Namco custom chip
+
+  * Voices: 3 simultaneous voices using wavetable synthesis
+
+* Ports and I/O:
+
+  * Interrupt Enable: 5000h
+
+  * Sound Enable: 5001h
+
+  * Auxiliary Board Enable: 5002h (unused in Pacman)
+
+  * Flip Screen: 5003h
+
+  * Player Start Lights: 5004h (Player 1), 5005h (Player 2)
+
+  * Coin Lockout: 5006h
+
+  * Coin Counter: 5007h
+
+* Inputs:
+
+  * Joystick and Coin Slots: IN0 port (read-only at address 5000h)
+
+  * Player 2 Joystick and Start Buttons (cocktail mode only): IN1 port (read-only at address 5040h)
+
 DIP Switches: Read-only at address 5080h
 
-Video:
-Monitor Orientation: Vertical
-Type: CRT
-Resolution: 224x288 pixels
-Color Depth: 8-bit color
-Color Palette: 32 entries with RGB information
-Sprites: 8 independent 16x16 color sprites
+* Video:
 
-Audio:
-Sound Chip: Namco custom chip
+  * Monitor Orientation: Vertical
+
+  * Type: CRT
+
+  * Resolution: 224x288 pixels
+
+  * Color Depth: 8-bit color
+
+  * Color Palette: 32 entries with RGB information
+
+  * Sprites: 8 independent 16x16 color sprites
+
+* Audio:
+
+  * Sound Chip: Namco custom chip
+
 Voices: 3 simultaneous voices using wavetable synthesis
-Controls:
 
-Number of Simultaneous Players: 2
-Maximum Number of Players: 2
-Gameplay: Joint
-Control Panel Layout: Multiple Player
-Joystick: 4-way
-Buttons: 1 (Player 1 Start), 1 (Player 2 Start)
-Cabinet Style: Upright/Standard
+* Controls:
 
-This technical profile outlines the hardware and specifications of the original Pacman arcade machine, providing details on its CPU, memory layout, video processing, sound capabilities, input/output ports, and control options.
+  *  Number of Simultaneous Players: 2
+
+  * Maximum Number of Players: 2
+
+  * Gameplay: Joint
+
+  * Control Panel Layout: Multiple Player
+
+  * Joystick: 4-way
+
+  * Buttons: 1 (Player 1 Start), 1 (Player 2 Start)
+
+  * Cabinet Style: Upright/Standard
+
+
 
 
