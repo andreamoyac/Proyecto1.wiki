@@ -149,5 +149,35 @@ Voices: 3 simultaneous voices using wavetable synthesis
 
 * History of the game:
 
+Pac-Man was first released in Japan on 22 May 1980 and the creators of Pac-Man are Toru Iwatani and his development team at Namco, a Japanese video game company that later merged with Bandai to form Namco Bandai Games. Toru Iwatani is widely credited as the main creator of the game, having devised the concept and designed the characters and gameplay of Pac-Man.
+
+https://play-lh.googleusercontent.com/zoaJu7hoPm6LbaRzEvzPoCLRkQpaVudpFpjXQFtK13jiZEznz5oOo-Y-WUZnxYxmlcc
+https://estaticos-cdn.prensaiberica.es/clip/a42f41a2-cd88-4a3d-b557-d63bb854c470_alta-libre-aspect-ratio_default_0.jpg
+
+The hardware used in pacman arcade machines varied depending on the model but usually consisted of a circuit board designed specifically for the game including microprocessors and custom sound chips... Also included in the hardware were other components such as a cathode ray tube screen to display the game graphics, joystick controls and buttons for players to interact with the game, and a cabinet housing designed to house all of these hardware components in a safe and attractive manner. As time went on the hardware varied to suit different platforms and systems including home consoles, personal computers and mobile devices.
+
+* Versions of Pac-Man:
+
+  * Pac-Man (1980): The original version of the game released on arcade machines by Namco.
+
+  * Ms. Pac-Man (1981): Unofficial sequel created by Midway, which introduced a new playable character, more complex mazes and improved gameplay.
+
+  * Super Pac-Man (1982): A variant of the original game that introduced new gameplay mechanics, such as keys that unlock doors and different types of fruits that grant different bonuses.
+
+  * Pac-Man Plus (1982): Another variant of the original game with some changes in gameplay and enemies.
+
+  * Pac & Pal (1983): Introduced a new character named Miru, and gameplay elements such as moving fruits and a "pal" (little dog) that helps the player collect points.
+
+  * Jr. Pac-Man (1983): A version that featured larger, scrolling mazes, making the game more challenging.
+
+  * Pac-Land (1984): A version that took Pac-Man into a platform game in which he had to rescue his family while avoiding obstacles and enemies.
+
+  * Pac-Mania (1987): A reboot that featured improved graphics and the ability to jump over ghosts, as well as 3D mazes.
+
+  * Pac-Man Championship Edition (2007): A modern version that retains the essence of the original game but with improved graphics and sound, as well as new game modes and features.
+
+  * Pac-Man 256 (2015): An endless maze game in which the player must avoid being caught by the "glitch" that chases the player from the edge of the screen.
+
+
 
 
