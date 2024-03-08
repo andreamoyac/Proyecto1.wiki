@@ -52,3 +52,12 @@ It is estimated that over 400,000 Pac-Man arcade machines were produced, generat
 * Other awards and recognitions: In addition to these specific awards, Pac-Man has been honoured with numerous other awards and recognitions over the years. These can include video game industry awards, recognition for cultural impact, and mentions in lists of the greatest games of all time.
 
 # Technical profile:
+
+(info después cambiar:
+ Z80 CPU 
+224x288 color video
+ CPU is a Z80 clocked at 3.072 MHz
+
+
+
+)
