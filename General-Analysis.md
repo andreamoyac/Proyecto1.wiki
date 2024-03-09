@@ -151,8 +151,8 @@ Voices: 3 simultaneous voices using wavetable synthesis
 
 Pac-Man was first released in Japan on 22 May 1980 and the creators of Pac-Man are Toru Iwatani and his development team at Namco, a Japanese video game company that later merged with Bandai to form Namco Bandai Games. Toru Iwatani is widely credited as the main creator of the game, having devised the concept and designed the characters and gameplay of Pac-Man.
 
-https://play-lh.googleusercontent.com/zoaJu7hoPm6LbaRzEvzPoCLRkQpaVudpFpjXQFtK13jiZEznz5oOo-Y-WUZnxYxmlcc
-https://estaticos-cdn.prensaiberica.es/clip/a42f41a2-cd88-4a3d-b557-d63bb854c470_alta-libre-aspect-ratio_default_0.jpg
+<img src= "https://play-lh.googleusercontent.com/zoaJu7hoPm6LbaRzEvzPoCLRkQpaVudpFpjXQFtK13jiZEznz5oOo-Y-WUZnxYxmlcc" width="550" height="400" />
+<img src= "https://estaticos-cdn.prensaiberica.es/clip/a42f41a2-cd88-4a3d-b557-d63bb854c470_alta-libre-aspect-ratio_default_0.jpg" width="550" height="400" />
 
 The hardware used in pacman arcade machines varied depending on the model but usually consisted of a circuit board designed specifically for the game including microprocessors and custom sound chips... Also included in the hardware were other components such as a cathode ray tube screen to display the game graphics, joystick controls and buttons for players to interact with the game, and a cabinet housing designed to house all of these hardware components in a safe and attractive manner. As time went on the hardware varied to suit different platforms and systems including home consoles, personal computers and mobile devices.
 
