@@ -13,6 +13,7 @@ In short, the mood of "Pac-Man" is one of fun and enjoyment, making it a beloved
 ***
 
 ![Sprite-0010](https://github.com/andreamoyac/Proyecto1/assets/151613943/95f7b268-a025-43ea-ae74-1a0a8ac74753)
+![Sprite-0011](https://github.com/andreamoyac/Proyecto1/assets/151613943/cd0dba8e-6a6d-43c3-94ba-cc95f265a7aa)
 
 ***
 [Go up](#top)
