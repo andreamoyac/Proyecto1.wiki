@@ -12,8 +12,8 @@ Link to [Help for wiki things](https://docs.github.com/en/get-started/writing-on
 
 [Trello](https://trello.com/b/cYiZ005q/proyecto-1)
 
-Sections Index
-1.[General analysis](
+# Sections Index
+1.[General analysis]()
 
 2.[Design]()
 
