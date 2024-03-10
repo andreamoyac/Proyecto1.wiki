@@ -24,24 +24,24 @@ When you insert a coin, the menu changes to another one where it tells you to "p
 ![Start Menu](https://github.com/andreamoyac/Proyecto1/assets/151613943/14257595-46ff-4f23-9d82-5b7c0394279a)
 
 ## In Game Screens
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/c67c1749-3d63-4ebd-80db-a1d0f5dab923" width="1000" height="1000" />
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/45ae6eab-978e-4aa8-96d2-08f964025c0d" width="1000" height="1000" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/c67c1749-3d63-4ebd-80db-a1d0f5dab923" width="700" height="800" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/45ae6eab-978e-4aa8-96d2-08f964025c0d" width="700" height="800" />
 
 ## Level Completed
 
 When the player finishes a level, the maze colors flicker between blue and white.
 
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/38f5269a-071e-4199-b157-eb2856163333" width="1000" height="1000" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/38f5269a-071e-4199-b157-eb2856163333" width="700" height="800" />
 
 ## Game Over Screen
 
 When the player loses all their lifes, the text "GAME OVER" appears on screen and a few seconds later it returns to the intro menu.
 
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/059c07ff-c5a3-4638-8efc-145d8b17c109" width="1000" height="1000" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/059c07ff-c5a3-4638-8efc-145d8b17c109" width="700" height="800" />
 
 # HUD Analysis
 
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/c227fde8-470a-497a-b67d-95f9b0c6736d" width="1000" height="1000" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/c227fde8-470a-497a-b67d-95f9b0c6736d" width="700" height="800" />
 
 Light blue color: it shows which player's turn it is (1UP is "Player one's turn", and 2UP is "Player two's turn) and that player's score.
 
