@@ -47,7 +47,7 @@ Green color: it shows how many lifes left the player has.
 
 Yellow color: it shows how many fruits the player has eaten.
 
-![Sprite-0009](https://github.com/andreamoyac/Proyecto1/assets/151613943/3e2587cc-672f-4fa0-b7c7-37d509ca2f4a) width="1000" height="500"
+![Sprite-0009](https://github.com/andreamoyac/Proyecto1/assets/151613943/3e2587cc-672f-4fa0-b7c7-37d509ca2f4a)
 
 ***
 
