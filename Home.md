@@ -15,7 +15,7 @@ Link to [Help for wiki things](https://docs.github.com/en/get-started/writing-on
 # Sections Index
 1.[General analysis]()
 
-2.[Design]()
+2.[Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
 
 3.[UI]()
 
