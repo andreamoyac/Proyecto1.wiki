@@ -37,7 +37,7 @@ The Witness (2016): An open-world puzzle game featuring an island full of mazes 
 
 # Market Positioning 
 
-## Achivements
+## Achievements
 
 ## Sales 
 
