@@ -1,4 +1,4 @@
-# [**Home**](https://github.com/andreamoyac/Proyecto1/wiki/Welcome-Page)
+# [**Home**](https://github.com/andreamoyac/Proyecto1/wiki/Home)
 
 # [**General Analysis**](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
 
