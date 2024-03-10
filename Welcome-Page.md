@@ -23,11 +23,11 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 
 ## Index
 
-* 
-* 
-* 
-* 
-* 
+* General Analysis
+* Design
+* UI
+* Audio 
+* Art
 
 
 ***
