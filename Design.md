@@ -106,7 +106,7 @@ In Pac-Man, you control Pac-Man as he munches through a maze, gobbling up dots a
 
 The user controls in Pac-Man are straightforward and integral to gameplay:
 
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/186976f7-0322-4776-abd8-a5134ad874cd" width="400" height="200" >
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/186976f7-0322-4776-abd8-a5134ad874cd" width="600" height="200" >
 
 Directional Movement: Players can control Pac-Man's movement using arrow keys or a joystick. Pac-Man moves in the direction indicated by the player's input (up, down, left, right).
 
