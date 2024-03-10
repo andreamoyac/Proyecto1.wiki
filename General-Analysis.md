@@ -158,6 +158,8 @@ The hardware used in pacman arcade machines varied depending on the model but us
 
 * Versions of Pac-Man:
 
+<img src= "https://github.com/andreamoyac/Proyecto1/assets/151613163/28bfd866-92a0-4814-8147-f9215fcc8a71)" width="400" height="275" />
+
   * Pac-Man (1980): The original version of the game released on arcade machines by Namco.
 
   * Ms. Pac-Man (1981): Unofficial sequel created by Midway, which introduced a new playable character, more complex mazes and improved gameplay.
@@ -178,6 +180,7 @@ The hardware used in pacman arcade machines varied depending on the model but us
 
   * Pac-Man 256 (2015): An endless maze game in which the player must avoid being caught by the "glitch" that chases the player from the edge of the screen.
 
+...
 
 
 
