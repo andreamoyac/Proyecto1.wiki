@@ -8,11 +8,11 @@
 
 * HUD Analysis
 
-## Game Workflow
+# Game Workflow
 
-### Intro and Start Menu
-### Level Completed
-### Game Over Screen
+## Intro and Start Menu
+## Level Completed
+## Game Over Screen
 
-## HUD Analysis
+# HUD Analysis
 
