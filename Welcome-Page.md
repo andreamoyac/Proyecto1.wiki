@@ -27,7 +27,7 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 * [Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
 * [UI](https://github.com/andreamoyac/Proyecto1/wiki/UI)
 * [Audio](https://github.com/andreamoyac/Proyecto1/wiki/Audio)
-* [Art](
+* [Art](https://github.com/andreamoyac/Proyecto1/wiki/Art)
 
 
 ***
