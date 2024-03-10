@@ -21,7 +21,7 @@ Music Folder:
 <img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/5c1e2b9d-85a3-4272-8226-b081b3657a86" width="125" height="100" />
 
 
-intermission music: (el audio)
+intermission music:
 
 * Game Over Music: When you lose all your lives, the game plays a distinctive "game over" melody to signify the end of the game:
 <img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/eb660c81-2323-4476-a51c-310cd81226e3)" width="300" height="250" />
@@ -41,6 +41,9 @@ Game over Music: (el audio)
 * pacman got highscore: (extend)
 * pacman dying: (death 1-2)
 
+FX folder:
+
+https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX
 
 ***
 [Go up](#top)
