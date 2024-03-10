@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 <img src="https://i.blogs.es/5f6b4e/pac_evolution_by_theguy07-d73ndr1/1366_2000.png" width="1000" height="500" >
 
 ***
@@ -115,3 +117,7 @@ The user controls in Pac-Man are straightforward and integral to gameplay:
 Directional Movement: Players can control Pac-Man's movement using arrow keys or a joystick. Pac-Man moves in the direction indicated by the player's input (up, down, left, right).
 
 Start/Reset: The game typically begins with the player pressing a designated button (e.g., "Start" or "Enter") to initiate gameplay or restart the game after losing a life.
+
+***
+
+***
