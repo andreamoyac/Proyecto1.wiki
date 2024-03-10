@@ -1,6 +1,6 @@
 [Home](https://github.com/andreamoyac/Proyecto1/wiki/Welcome-Page)
 
-[General analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
+[General Analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
 
 [Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
 
