@@ -1,6 +1,6 @@
 # PixelWorks CO: Pac-Man
+![image](https://github.com/andreamoyac/Proyecto1/assets/151613163/6cc8e956-0279-4eec-9b17-74f4bcacacd6)
 
-(logo)
 PixelWorks CO logo
 
 ***
