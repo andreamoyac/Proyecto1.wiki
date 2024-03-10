@@ -48,7 +48,9 @@ There are four larger-than-normal spots near the corners of the maze called Powe
 
 ## Enemies
 
-<img src="https://puregaming.es/wp-content/uploads/2016/05/pacman_ghosts.jpg" width="1000" height="500" >
+
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/d462f985-7557-4b54-8c06-f93304882a63" width="500" height="200" >
+
 
 Pac-man's enemies are four ghosts called Blinky, Inky, Pinky, Clyde and each of them have different characteristics.
 
@@ -103,6 +105,8 @@ In Pac-Man, you control Pac-Man as he munches through a maze, gobbling up dots a
 ## Controls:
 
 The user controls in Pac-Man are straightforward and integral to gameplay:
+
+![image](https://github.com/andreamoyac/Proyecto1/assets/151613163/186976f7-0322-4776-abd8-a5134ad874cd)
 
 Directional Movement: Players can control Pac-Man's movement using arrow keys or a joystick. Pac-Man moves in the direction indicated by the player's input (up, down, left, right).
 
