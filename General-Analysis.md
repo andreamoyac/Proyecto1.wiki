@@ -180,7 +180,8 @@ The hardware used in pacman arcade machines varied depending on the model but us
 
   * Pac-Man 256 (2015): An endless maze game in which the player must avoid being caught by the "glitch" that chases the player from the edge of the screen.
 
-...
+  * ...
+
 
 
 
