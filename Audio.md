@@ -37,8 +37,8 @@ https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/
 * power-up: (power-pellet)
 * pacman eating ghost: (eat_ghost)
 * ghost eyes back to their base: (retreating)
-* pacman got highscore: (extend)
-* pacman dying: [death 1](https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX/death_1.wav)
+* pacman got highscore: [extend](Sound/FX/extend.wav)
+* pacman dying: [death 1](https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX/death_1.wav)  [death 2](Sound/FX/death_2.wav)
 
 FX folder:
 
