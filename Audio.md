@@ -32,15 +32,14 @@ https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/
 
 # FX
 
-* pacman eating: (munch 1-2)
-* pacman eating fruit: (eat fruit)
-* ghost siren sound: (srien 1-5)
-* power-up: (power-pellet)
-* pacman eating ghost: (eat_ghost)
-* ghost eyes back to their base: (retreating)
+* pacman eating: [munch1](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/munch_1.wav)[munch2](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/munch_2.wav)
+* pacman eating fruit: [eat_fruit](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/eat_fruit.wav)
+* ghost siren sound: [siren1](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/siren_1.wav)[siren2](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/siren_2.wav)[siren3](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/siren_3.wav)[siren4](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/siren_4.wav)[siren5](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/siren_4.wav)
+* power-up: [power-pellet](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/power_pellet.wav)
+* pacman eating ghost: [eat_ghost](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/eat_ghost.wav)
+* ghost eyes back to their base: [retreating](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/retreating.wav)
 * pacman got highscore: [extend](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/extend.wav)
-* pacman dying: [death 1](https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX/death_1.wav)  [death 2](Sound/FX/death_2.wav)
-
+* pacman dying: [death 1](https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX/death_1.wav)  [death 2](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/death_2.wav)
 FX folder:
 
 https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX
