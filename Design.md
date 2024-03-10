@@ -31,6 +31,8 @@ Although the Pacman games don't come with a deep story, they have changed the ga
 
 ## Awards:
 
+![image](https://github.com/andreamoyac/Proyecto1/assets/151613163/f6b5a386-98f0-4760-af60-c021e7d9311b)
+
 Pac-Man, apart from eating the dots, can get extra points if he eats some prizes that appear twice per level just below the box in the centre of the maze where the ghosts come out of, those prizes are:
 
 * Level 1: Cherry 100 points.
@@ -78,7 +80,7 @@ When Pac-Man comes into contact with a ghost while not under the effect of a Pow
 
 ## Gameplay:
 
-<img src="https://i.guim.co.uk/img/media/8152f8ea7f06fd8ef5c68a3a594e6ac35dfd774b/0_342_800_480/master/800.jpg?width=465&dpr=1&s=none" width="550" height="200" >
+<img src="https://i.guim.co.uk/img/media/8152f8ea7f06fd8ef5c68a3a594e6ac35dfd774b/0_342_800_480/master/800.jpg?width=465&dpr=1&s=none" width="550" height="300" >
 
 In Pac-Man, you control Pac-Man as he munches through a maze, gobbling up dots and avoiding colorful ghosts. Here's the lowdown:
 
