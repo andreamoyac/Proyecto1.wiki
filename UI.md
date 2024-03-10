@@ -3,6 +3,7 @@
 * Game Workflow
 
   * Intro and Start Menu
+  * In Game Screens
   * Level Completed
   * Game Over Screen
 
@@ -11,6 +12,13 @@
 # Game Workflow
 
 ## Intro and Start Menu
+
+The game starts with a looped animation of Pac-Man escaping from the ghosts and then eating a Power Pellet, an energizer that powers up Pac-Man. Once it eats the energizer, it goes after the ghosts to eat and defeat them. Alongside this, in this screen they also present the enemies with their names and nicknames, both in Japanese and English.
+There also appears the high score and it tells the player how many points are the Pac-Dots and Power Pellet worth.
+
+When you insert a coin, the menu changes to another one where it tells you to "push start button" to start the game, the number of players (if there is only one credit, it will say "1 player only" but if there is more than one credit, it will give you the option of "1 or 2 players". Then, when the "START" button is pressed, it sends the player to the game screen.
+
+## In Game Screens
 ## Level Completed
 ## Game Over Screen
 
