@@ -187,7 +187,7 @@ The hardware used in pacman arcade machines varied depending on the model but us
   * ...
 
 ***
-
+[Go up](#top)
 ***
 
 
