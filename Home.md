@@ -45,14 +45,14 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 
 
 # Sections Index
-1.[General analysis]()
+1.[General analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
 
 2.[Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
 
-3.[UI]()
+3.[UI](https://github.com/andreamoyac/Proyecto1/wiki/UI)
 
-4.[Audio]()
+4.[Audio](https://github.com/andreamoyac/Proyecto1/wiki/Audio)
 
-5.[Art]()
+5.[Art](https://github.com/andreamoyac/Proyecto1/wiki/Art)
 
 6.[External links]()
