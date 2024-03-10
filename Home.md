@@ -1,3 +1,4 @@
+<a Go up="arriba"></a>
 # PixelWorks CO: Pac-Man
 ![image](https://github.com/andreamoyac/Proyecto1/assets/151613163/6cc8e956-0279-4eec-9b17-74f4bcacacd6)
 
@@ -46,4 +47,6 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 * [ Statista ](https://es.statista.com/grafico/21796/numero-de-maquinas-recreativas-vendidas-en-todo-el-mundo/) 
 * [ Pacman Hardware ](https://www.walkofmind.com/programming/pie/hardware.htm)
 
+***
+[Go up](#arriba)
 ***
