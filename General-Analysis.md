@@ -51,6 +51,8 @@ It is estimated that over 400,000 Pac-Man arcade machines were produced, generat
 
 * Other awards and recognitions: In addition to these specific awards, Pac-Man has been honoured with numerous other awards and recognitions over the years. These can include video game industry awards, recognition for cultural impact, and mentions in lists of the greatest games of all time.
 
+![image](https://github.com/andreamoyac/Proyecto1/assets/151613163/e20c2c75-1ecc-4429-89b0-b4251db8eaf8)
+
 ***
 
 # Technical profile:
