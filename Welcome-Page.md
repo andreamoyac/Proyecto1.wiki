@@ -1,7 +1,7 @@
 # PixelWorks CO: Pac-Man
 
 (logo)
-nombre del estudio logo
+PixelWorks CO logo
 
 ***
 
