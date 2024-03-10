@@ -7,7 +7,7 @@
 
 * Pac-Man Theme: This is the main theme of the game, often played on the title screen and throughout gameplay:
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b5267917-fea9-437b-8ea8-1c7eead89181/dfhdfxa-96d31e2e-2114-4706-adb8-eae9a1193e3e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2I1MjY3OTE3LWZlYTktNDM3Yi04ZWE4LTFjN2VlYWQ4OTE4MVwvZGZoZGZ4YS05NmQzMWUyZS0yMTE0LTQ3MDYtYWRiOC1lYWU5YTExOTNlM2UucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.GlrpV9mnWZHAQxoPKXWCm3zL5txKUqdf9lyqyGUcIsQ" width="400" height="250" />
-<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/64f1448f-8ed2-4a11-ab64-f00e16348149)" width="300" height="250" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/64f1448f-8ed2-4a11-ab64-f00e16348149)" width="275" height="250" />
 
 pacman Theme: (el audio)
 
