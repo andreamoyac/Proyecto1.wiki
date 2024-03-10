@@ -26,3 +26,7 @@ When you insert a coin, the menu changes to another one where it tells you to "p
 # HUD Analysis
 ![hud](https://github.com/andreamoyac/Proyecto1/assets/151613943/c227fde8-470a-497a-b67d-95f9b0c6736d)
 
+
+***
+[Go up](#top)
+***
