@@ -34,7 +34,7 @@ Gmae over Music: (el audio)
 
 # FX
 
-* pacman eating:(munch 1-2)
+* pacman eating: (munch 1-2)
 * pacman eating fruit: (eat fruit)
 * ghost siren sound: (srien 1-5)
 * power-up: (power-pellet)
