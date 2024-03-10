@@ -1,4 +1,4 @@
-# Nombre del Studio: Pac-Man
+# PixelWorks CO: Pac-Man
 
 (logo)
 nombre del estudio logo
