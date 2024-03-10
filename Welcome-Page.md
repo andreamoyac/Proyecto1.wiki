@@ -34,8 +34,8 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 
 ## Members
 
-* github [andreamoya](https://github.com/andreamoyac)
-* github [JonyDProgramer](https://github.com/JonyDProgramer)
+* Github: [andreamoya](https://github.com/andreamoyac)
+* Github: [JonyDProgramer](https://github.com/JonyDProgramer)
 
 ***
 
