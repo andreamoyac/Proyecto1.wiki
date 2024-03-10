@@ -40,6 +40,7 @@ https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/
 * ghost eyes back to their base: [retreating](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/retreating.wav)
 * pacman got highscore: [extend](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/extend.wav)
 * pacman dying: [death 1](https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX/death_1.wav)  [death 2](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/FX/death_2.wav)
+
 FX folder:
 
 https://github.com/andreamoyac/Proyecto1/tree/main/Sound/FX
