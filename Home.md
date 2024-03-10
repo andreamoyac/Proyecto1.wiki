@@ -1,7 +1,7 @@
-# Nombre del Studio: Pac-Man
+# PixelWorks CO: Pac-Man
+![image](https://github.com/andreamoyac/Proyecto1/assets/151613163/6cc8e956-0279-4eec-9b17-74f4bcacacd6)
 
-(logo)
-nombre del estudio logo
+PixelWorks CO logo
 
 ***
 
@@ -23,36 +23,27 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 
 ## Index
 
-* 
-* 
-* 
-* 
-* 
+* [General Analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
+* [Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
+* [UI](https://github.com/andreamoyac/Proyecto1/wiki/UI)
+* [Audio](https://github.com/andreamoyac/Proyecto1/wiki/Audio)
+* [Art](https://github.com/andreamoyac/Proyecto1/wiki/Art)
 
 
 ***
 
 ## Members
 
-* github [andreamoya](https://github.com/andreamoyac)
-* github [JonyDProgramer](https://github.com/JonyDProgramer)
+* Github: [andreamoya](https://github.com/andreamoyac)
+* Github: [JonyDProgramer](https://github.com/JonyDProgramer)
 
 ***
 
-## Team photo
+## References
+
+* [ Pacman Wiki ](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiXperQmeCEAxWVTaQEHdT5CV4QFnoECAYQAQ&url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FPac-Man&usg=AOvVaw3Z5gWM_VlcSZ8f6dSHRBro&opi=89978449)
+* [ maze videogames wiki ](https://en.wikipedia.org/wiki/List_of_maze_video_games)
+* [ Statista ](https://es.statista.com/grafico/21796/numero-de-maquinas-recreativas-vendidas-en-todo-el-mundo/) 
+* [ Pacman Hardware ](https://www.walkofmind.com/programming/pie/hardware.htm)
 
 ***
-
-
-# Sections Index
-1.[General Analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
-
-2.[Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
-
-3.[UI](https://github.com/andreamoyac/Proyecto1/wiki/UI)
-
-4.[Audio](https://github.com/andreamoyac/Proyecto1/wiki/Audio)
-
-5.[Art](https://github.com/andreamoyac/Proyecto1/wiki/Art)
-
-6.[External links]()
