@@ -119,5 +119,5 @@ Directional Movement: Players can control Pac-Man's movement using arrow keys or
 Start/Reset: The game typically begins with the player pressing a designated button (e.g., "Start" or "Enter") to initiate gameplay or restart the game after losing a life.
 
 ***
-
+[Go up](#top)
 ***
