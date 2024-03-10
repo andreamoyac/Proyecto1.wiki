@@ -149,7 +149,7 @@ Voices: 3 simultaneous voices using wavetable synthesis
 
 ***
 
-* History of the game:
+# History of the game:
 
 Pac-Man was first released in Japan on 22 May 1980 and the creators of Pac-Man are Toru Iwatani and his development team at Namco, a Japanese video game company that later merged with Bandai to form Namco Bandai Games. Toru Iwatani is widely credited as the main creator of the game, having devised the concept and designed the characters and gameplay of Pac-Man.
 
