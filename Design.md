@@ -1,5 +1,7 @@
 <img src="https://i.blogs.es/5f6b4e/pac_evolution_by_theguy07-d73ndr1/1366_2000.png" width="1000" height="500" >
 
+***
+
 # Narrative structure:
 
 Pacman does not have a detailed background storyline in the traditional sense. The game is set in a simple, abstract maze-like environment where the player controls Pacman, a yellow circular character, tasked with eating all the dots while avoiding ghosts. The game's focus is primarily on arcade-style gameplay rather than narrative depth. However, the overarching premise is that Pacman is navigating through a maze filled with these dots and ghosts, aiming to clear each level by consuming all the dots without being caught. The absence of a complex narrative allows players to focus on the game's core mechanics and enjoy its timeless gameplay experience.
