@@ -23,7 +23,7 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 
 ## Index
 
-* General Analysis
+* [General Analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
 * Design
 * UI
 * Audio 
