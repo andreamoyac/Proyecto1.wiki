@@ -48,6 +48,8 @@ There are four larger-than-normal spots near the corners of the maze called Powe
 
 ## Enemies
 
+<img src="https://puregaming.es/wp-content/uploads/2016/05/pacman_ghosts.jpg" width="1000" height="500" >
+
 Pac-man's enemies are four ghosts called Blinky, Inky, Pinky, Clyde and each of them have different characteristics.
 
 * Blinky (Red). After Pac-Man eats a certain amount of points, his speed increases considerably (this number decreases at higher levels). Blinky chases Pac-Man directly.
