@@ -38,7 +38,7 @@ https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/
 * pacman eating ghost: (eat_ghost)
 * ghost eyes back to their base: (retreating)
 * pacman got highscore: (extend)
-* pacman dying: (death 1-2)
+* pacman dying: (death 1-2) [muerte](https://github.com/andreamoyac/Proyecto1/tree/main/Sound)
 
 FX folder:
 
