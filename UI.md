@@ -26,8 +26,11 @@ When you insert a coin, the menu changes to another one where it tells you to "p
 # HUD Analysis
 ![hud](https://github.com/andreamoyac/Proyecto1/assets/151613943/c227fde8-470a-497a-b67d-95f9b0c6736d)
 Light blue color: it shows which player's turn it is (1UP is "Player one's turn", and 2UP is "Player two's turn) and that player's score.
+
 Red color: it shows the high score.
+
 Green color: it shows how many lifes left the player has.
+
 Yellow color: it shows how many fruits the player has eaten.
 ![Sprite-0001](https://github.com/andreamoyac/Proyecto1/assets/151613943/fe9725e7-6b9f-49f9-819f-e536236a4f22)
 ![Sprite-0002](https://github.com/andreamoyac/Proyecto1/assets/151613943/2c5ba23c-4e95-48d9-a153-9338311de590)
