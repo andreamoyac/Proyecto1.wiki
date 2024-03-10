@@ -49,5 +49,5 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 * [ Pacman Hardware ](https://www.walkofmind.com/programming/pie/hardware.htm)
 
 ***
-[Texto del enlace](#top)
+[Go up](#top)
 ***
