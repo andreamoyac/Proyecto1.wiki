@@ -45,7 +45,7 @@ The game involves players controlling Pac-Man as he navigates a maze, aiming to 
 
 
 # Sections Index
-1.[General analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
+1.[General Analysis](https://github.com/andreamoyac/Proyecto1/wiki/General-analysis)
 
 2.[Design](https://github.com/andreamoyac/Proyecto1/wiki/Design)
 
