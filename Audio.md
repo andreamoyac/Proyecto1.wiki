@@ -8,16 +8,40 @@
 
 # Music
 
-Pac-Man Theme: This is the main theme of the game, often played on the title screen and throughout gameplay:
-
+* Pac-Man Theme: This is the main theme of the game, often played on the title screen and throughout gameplay:
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b5267917-fea9-437b-8ea8-1c7eead89181/dfhdfxa-96d31e2e-2114-4706-adb8-eae9a1193e3e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2I1MjY3OTE3LWZlYTktNDM3Yi04ZWE4LTFjN2VlYWQ4OTE4MVwvZGZoZGZ4YS05NmQzMWUyZS0yMTE0LTQ3MDYtYWRiOC1lYWU5YTExOTNlM2UucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.GlrpV9mnWZHAQxoPKXWCm3zL5txKUqdf9lyqyGUcIsQ" width="400" height="250" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/64f1448f-8ed2-4a11-ab64-f00e16348149)" width="300" height="250" />
 
-pacman Theme: 
-
-Intermission Music: Pac-Man features intermission music that plays between levels or during cutscenes. These tracks are usually short and upbeat:
+pacman Theme: (el audio)
 
 
-Game Over Music: When you lose all your lives, the game plays a distinctive "game over" melody to signify the end of the game:
+* Intermission Music: Pac-Man features intermission music that plays between levels or during cutscenes. These tracks are usually short and upbeat:
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/830b5354-3a72-4d3d-9f16-3a02bb25e712" width="125" height="100" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/c185e8f3-8b1e-4774-b5de-e719e61d7c1b" width="125" height="100" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/992f03c8-9ddf-487e-97c9-765352b81954" width="125" height="100" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/c31b87f0-b0a6-4ace-afa4-ee20af1546a9" width="125" height="100" />
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/5c1e2b9d-85a3-4272-8226-b081b3657a86" width="125" height="100" />
+
+
+intermission music: (el audio)
+
+* Game Over Music: When you lose all your lives, the game plays a distinctive "game over" melody to signify the end of the game:
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/eb660c81-2323-4476-a51c-310cd81226e3)" width="300" height="250" />
+
+Gmae over Music: (el audio)
+
+***
+
+# FX
+
+* pacman eating:(munch 1-2)
+* pacman eating fruit: (eat fruit)
+* ghost siren sound: (srien 1-5)
+* power-up: (power-pellet)
+* pacman eating ghost: (eat_ghost)
+* ghost eyes back to their base: (retreating)
+* pacman got highscore: (extend)
+* pacman dying: (death 1-2)
 
 
 ***
