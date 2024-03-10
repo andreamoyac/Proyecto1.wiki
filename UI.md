@@ -18,6 +18,7 @@ The game starts with a looped animation of Pac-Man escaping from the ghosts and 
 There also appears the high score and it tells the player how many points are the Pac-Dots and Power Pellet worth.
 
 ![Intro](https://github.com/andreamoyac/Proyecto1/assets/151613943/7c2cf5f6-900e-445c-b4af-bdb1d6f66852)
+<img src="https://github.com/andreamoyac/Proyecto1/assets/151613943/7c2cf5f6-900e-445c-b4af-bdb1d6f66852" width="1000" height="1000" />
 
 When you insert a coin, the menu changes to another one where it tells you to "push start button" to start the game, the number of players (if there is only one credit, it will say "1 player only" but if there is more than one credit, it will give you the option of "1 or 2 players". Then, when the "START" button is pressed, it sends the player to the game screen.
 
