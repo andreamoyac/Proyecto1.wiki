@@ -11,7 +11,7 @@
 
 Music Folder:
 
-"https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/"
+https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/
 
 * Intermission Music: Pac-Man features intermission music that plays between levels or during cutscenes. These tracks are usually short and upbeat:
 <img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/830b5354-3a72-4d3d-9f16-3a02bb25e712" width="125" height="100" />
