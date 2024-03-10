@@ -25,6 +25,7 @@
 <img src="https://github.com/andreamoyac/Proyecto1/assets/151613163/eb660c81-2323-4476-a51c-310cd81226e3)" width="300" height="250" />
 
 [Game Over music](https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/Pacman_Game_over.ogg)
+
 Music Folder:
 
 https://github.com/andreamoyac/Proyecto1/blob/main/Sound/Music/
